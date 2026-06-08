@@ -6,6 +6,25 @@
   <meta name="description" content="زيت شعاع الذهب - القوة الحقيقية من الطبيعة في كل قطرة. تركيبة من سبعة زيوت طبيعية لتطويل وتكثيف الشعر." />
   <meta name="keywords" content="زيت شعاع الذهب, زيت شعر, تطويل الشعر, تكثيف الشعر, زيوت طبيعية" />
   <title>زيت شعاع الذهب | القوة الحقيقية من الطبيعة</title>
+  <!-- Open Graph / WhatsApp / Social Media -->
+  <meta property="og:type" content="product" />
+  <meta property="og:title" content="زيت شعاع الذهب | القوة الحقيقية من الطبيعة" />
+  <meta property="og:description" content="تركيبة فريدة من 7 زيوت طبيعية لتطويل وتكثيف الشعر، علاج القشرة ومنع التساقط. اطلب الآن عبر واتساب." />
+  <meta property="og:image" content="hero-bottle.png" />
+  <meta property="og:url" content="https://shoaa-aldhb.onrender.com/" />
+  <meta property="og:locale" content="ar_AR" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="زيت شعاع الذهب" />
+  <meta name="twitter:description" content="القوة الحقيقية من الطبيعة في كل قطرة" />
+  <meta name="twitter:image" content="hero-bottle.png" />
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX');
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&family=Amiri:wght@400;700&display=swap" rel="stylesheet" />
@@ -873,6 +892,235 @@
       animation: none;
     }
     .float-whatsapp svg { width: 30px; height: 30px; fill: white; }
+    /* نبضة واتساب */
+    .float-whatsapp::before {
+      content: '';
+      position: absolute;
+      width: 100%; height: 100%;
+      border-radius: 50%;
+      background: rgba(37,211,102,0.4);
+      animation: waPulse 2s ease-out infinite;
+      z-index: -1;
+    }
+    @keyframes waPulse {
+      0% { transform: scale(1); opacity: 0.8; }
+      100% { transform: scale(2.2); opacity: 0; }
+    }
+
+    /* ===== Countdown Banner ===== */
+    .countdown-banner {
+      background: linear-gradient(135deg, #1A0E00, #2D1800);
+      border-bottom: 1px solid rgba(212,175,55,0.3);
+      padding: 12px 5%;
+      text-align: center;
+      position: relative;
+      z-index: 999;
+    }
+    .countdown-banner p {
+      font-size: 0.9rem;
+      color: var(--gold-light);
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+    .countdown-timer {
+      display: inline-flex;
+      gap: 12px;
+      align-items: center;
+    }
+    .countdown-unit {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      background: rgba(212,175,55,0.12);
+      border: 1px solid rgba(212,175,55,0.3);
+      border-radius: 8px;
+      padding: 6px 14px;
+      min-width: 56px;
+    }
+    .countdown-unit .num {
+      font-size: 1.4rem;
+      font-weight: 900;
+      color: var(--gold);
+      line-height: 1;
+    }
+    .countdown-unit .lbl {
+      font-size: 0.65rem;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+    .countdown-sep {
+      font-size: 1.4rem;
+      font-weight: 900;
+      color: var(--gold);
+    }
+
+    /* ===== Sales Proof ===== */
+    .sales-proof-bar {
+      background: rgba(212,175,55,0.06);
+      border-top: 1px solid rgba(212,175,55,0.15);
+      border-bottom: 1px solid rgba(212,175,55,0.15);
+      padding: 18px 5%;
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      flex-wrap: wrap;
+      position: relative;
+      z-index: 1;
+    }
+    .proof-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.9rem;
+      color: var(--text-light);
+    }
+    .proof-icon { font-size: 1.3rem; }
+    .proof-num { font-weight: 800; color: var(--gold); font-size: 1.1rem; }
+
+    /* ===== Before After Section ===== */
+    .before-after-section {
+      padding: 100px 5%;
+      background: linear-gradient(180deg, var(--black) 0%, #0D0800 50%, var(--black) 100%);
+    }
+    .ba-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+    .ba-card {
+      background: rgba(255,255,255,0.03);
+      border: 1px solid rgba(212,175,55,0.15);
+      border-radius: 20px;
+      overflow: hidden;
+      transition: var(--transition);
+    }
+    .ba-card:hover { transform: translateY(-6px); border-color: rgba(212,175,55,0.4); box-shadow: var(--shadow-gold); }
+    .ba-header {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+    }
+    .ba-side {
+      padding: 20px;
+      text-align: center;
+    }
+    .ba-side.before { background: rgba(255,255,255,0.02); border-left: 1px solid rgba(212,175,55,0.1); }
+    .ba-side.after { background: rgba(212,175,55,0.05); }
+    .ba-label {
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+    .ba-side.before .ba-label { color: var(--text-muted); }
+    .ba-side.after .ba-label { color: var(--gold); }
+    .ba-emoji { font-size: 2.5rem; display: block; margin-bottom: 8px; }
+    .ba-desc { font-size: 0.85rem; color: var(--text-muted); line-height: 1.5; }
+    .ba-footer {
+      padding: 16px 20px;
+      border-top: 1px solid rgba(212,175,55,0.1);
+      text-align: center;
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--gold-light);
+    }
+
+    /* ===== Price Section ===== */
+    .price-section {
+      padding: 60px 5%;
+      background: var(--black);
+    }
+    .price-card {
+      max-width: 480px;
+      margin: 0 auto;
+      background: rgba(255,255,255,0.03);
+      border: 2px solid rgba(212,175,55,0.3);
+      border-radius: 24px;
+      padding: 40px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .price-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, var(--gold-dark), var(--gold), var(--gold-light), var(--gold));
+    }
+    .price-badge-top {
+      display: inline-block;
+      background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+      color: var(--black);
+      font-size: 0.75rem;
+      font-weight: 800;
+      padding: 5px 16px;
+      border-radius: 50px;
+      margin-bottom: 20px;
+      letter-spacing: 1px;
+    }
+    .price-old {
+      font-size: 1.1rem;
+      color: var(--text-muted);
+      text-decoration: line-through;
+      margin-bottom: 4px;
+    }
+    .price-new {
+      font-size: 3rem;
+      font-weight: 900;
+      color: var(--gold);
+      line-height: 1;
+      margin-bottom: 4px;
+    }
+    .price-currency { font-size: 1.2rem; vertical-align: super; }
+    .price-desc {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-bottom: 24px;
+    }
+    .price-features {
+      list-style: none;
+      margin-bottom: 28px;
+      text-align: right;
+    }
+    .price-features li {
+      padding: 8px 0;
+      font-size: 0.9rem;
+      color: var(--text-light);
+      border-bottom: 1px solid rgba(212,175,55,0.08);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .price-features li:last-child { border-bottom: none; }
+    .price-check { color: var(--gold); font-size: 1rem; }
+
+    /* ===== Guarantee & Shipping ===== */
+    .guarantee-section {
+      padding: 70px 5%;
+      background: linear-gradient(180deg, var(--black) 0%, var(--dark2) 100%);
+    }
+    .guarantee-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 24px;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+    .guarantee-card {
+      background: rgba(255,255,255,0.03);
+      border: 1px solid rgba(212,175,55,0.15);
+      border-radius: 20px;
+      padding: 30px 24px;
+      text-align: center;
+      transition: var(--transition);
+    }
+    .guarantee-card:hover { transform: translateY(-6px); border-color: rgba(212,175,55,0.35); }
+    .guarantee-icon { font-size: 2.5rem; margin-bottom: 14px; display: block; }
+    .guarantee-card h3 { font-size: 1rem; font-weight: 700; color: var(--gold-light); margin-bottom: 8px; }
+    .guarantee-card p { font-size: 0.85rem; color: var(--text-muted); line-height: 1.6; }
     .float-whatsapp-tooltip {
       position: absolute;
       right: 70px;
@@ -1013,6 +1261,18 @@
 </head>
 <body>
 
+<!-- Countdown Banner -->
+<div class="countdown-banner" id="countdown-banner">
+  <p>🔥 عرض محدود — ينتهي العرض خلال:</p>
+  <div class="countdown-timer">
+    <div class="countdown-unit"><span class="num" id="cd-hours">23</span><span class="lbl">ساعة</span></div>
+    <span class="countdown-sep">:</span>
+    <div class="countdown-unit"><span class="num" id="cd-mins">59</span><span class="lbl">دقيقة</span></div>
+    <span class="countdown-sep">:</span>
+    <div class="countdown-unit"><span class="num" id="cd-secs">59</span><span class="lbl">ثانية</span></div>
+  </div>
+</div>
+
 <!-- Particles Canvas -->
 <canvas id="particles-canvas"></canvas>
 
@@ -1080,6 +1340,14 @@
     </div>
   </div>
 </section>
+
+<!-- ===== SALES PROOF BAR ===== -->
+<div class="sales-proof-bar">
+  <div class="proof-item"><span class="proof-icon">📦</span> تم بيع أكثر من <span class="proof-num">+500</span> زجاجة</div>
+  <div class="proof-item"><span class="proof-icon">⭐</span> تقييم <span class="proof-num">4.9/5</span> من العملاء</div>
+  <div class="proof-item"><span class="proof-icon">🔄</span> نسبة رضا <span class="proof-num">98%</span></div>
+  <div class="proof-item"><span class="proof-icon">🚚</span> توصيل سريع لجميع المناطق</div>
+</div>
 
 <!-- ===== WHY SECTION ===== -->
 <section class="why-section" id="why">
@@ -1181,6 +1449,88 @@
   </div>
 </section>
 
+<!-- ===== BEFORE AFTER SECTION ===== -->
+<section class="before-after-section" id="results">
+  <div class="section-header reveal">
+    <div class="section-tag">النتائج</div>
+    <h2 class="section-title">قبل وبعد استخدام شعاع الذهب</h2>
+    <div class="section-divider"></div>
+    <p class="section-desc">نتائج حقيقية يلاحظها عملاؤنا خلال أسابيع قليلة من الاستخدام المنتظم</p>
+  </div>
+  <div class="ba-grid">
+    <div class="ba-card reveal" style="transition-delay:0.1s">
+      <div class="ba-header">
+        <div class="ba-side before">
+          <span class="ba-label">قبل</span>
+          <span class="ba-emoji">😞</span>
+          <p class="ba-desc">شعر هش وضعيف يتساقط بكثرة</p>
+        </div>
+        <div class="ba-side after">
+          <span class="ba-label">بعد</span>
+          <span class="ba-emoji">😍</span>
+          <p class="ba-desc">شعر قوي وكثيف لا يتساقط</p>
+        </div>
+      </div>
+      <div class="ba-footer">✨ نتائج خلال 3-4 أسابيع</div>
+    </div>
+    <div class="ba-card reveal" style="transition-delay:0.2s">
+      <div class="ba-header">
+        <div class="ba-side before">
+          <span class="ba-label">قبل</span>
+          <span class="ba-emoji">🌧️</span>
+          <p class="ba-desc">قشرة مزعجة وفروة رأس جافة</p>
+        </div>
+        <div class="ba-side after">
+          <span class="ba-label">بعد</span>
+          <span class="ba-emoji">☀️</span>
+          <p class="ba-desc">فروة رأس نظيفة وصحية تماماً</p>
+        </div>
+      </div>
+      <div class="ba-footer">✨ نتائج خلال أسبوعين</div>
+    </div>
+    <div class="ba-card reveal" style="transition-delay:0.3s">
+      <div class="ba-header">
+        <div class="ba-side before">
+          <span class="ba-label">قبل</span>
+          <span class="ba-emoji">🌾</span>
+          <p class="ba-desc">شعر جاف وخشن بلا لمعان</p>
+        </div>
+        <div class="ba-side after">
+          <span class="ba-label">بعد</span>
+          <span class="ba-emoji">✨</span>
+          <p class="ba-desc">شعر ناعم كالحرير ولامع</p>
+        </div>
+      </div>
+      <div class="ba-footer">✨ نتائج خلال أسبوع واحد</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PRICE SECTION ===== -->
+<section class="price-section" id="price">
+  <div class="section-header reveal">
+    <div class="section-tag">السعر</div>
+    <h2 class="section-title">عرض خاص محدود</h2>
+    <div class="section-divider"></div>
+  </div>
+  <div class="price-card reveal">
+    <span class="price-badge-top">🔥 عرض محدود</span>
+    <p class="price-old">السعر الأصلي: 3,500 ريال</p>
+    <div class="price-new"><span class="price-currency">ر.ي</span> 2,500</div>
+    <p class="price-desc">زجاجة 200 مل — توفير 1,000 ريال</p>
+    <ul class="price-features">
+      <li><span class="price-check">✓</span> 7 زيوت طبيعية 100%</li>
+      <li><span class="price-check">✓</span> توصيل سريع لجميع المناطق</li>
+      <li><span class="price-check">✓</span> ضمان الرضا أو استرداد المبلغ</li>
+      <li><span class="price-check">✓</span> مناسب للرجال والنساء</li>
+    </ul>
+    <a href="https://wa.me/967772913503?text=السلام عليكم، أرغب بطلب زيت شعاع الذهب بسعر العرض." target="_blank" class="btn-cta-large" style="font-size:1rem;padding:16px 36px">
+      <svg viewBox="0 0 24 24" fill="currentColor" style="width:22px;height:22px"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      احجز بسعر العرض الآن
+    </a>
+  </div>
+</section>
+
 <!-- ===== USAGE SECTION ===== -->
 <section class="usage-section" id="usage">
   <div class="section-header reveal">
@@ -1217,6 +1567,37 @@
         <h3>التكرار الأمثل</h3>
         <p>يستخدم مرة أو مرتين أسبوعياً للحصول على أفضل النتائج في أقصر وقت ممكن</p>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== GUARANTEE & SHIPPING SECTION ===== -->
+<section class="guarantee-section" id="guarantee">
+  <div class="section-header reveal">
+    <div class="section-tag">ضماناتنا</div>
+    <h2 class="section-title">نضمن رضاك الكامل</h2>
+    <div class="section-divider"></div>
+  </div>
+  <div class="guarantee-grid">
+    <div class="guarantee-card reveal" style="transition-delay:0.1s">
+      <span class="guarantee-icon">🛡️</span>
+      <h3>ضمان استرداد المبلغ</h3>
+      <p>إذا لم تكن راضياً عن النتيجة خلال 30 يوماً نرد لك المبلغ كاملاً بدون أي شروط</p>
+    </div>
+    <div class="guarantee-card reveal" style="transition-delay:0.2s">
+      <span class="guarantee-icon">🚚</span>
+      <h3>توصيل سريع</h3>
+      <p>نوصل طلبك لجميع مناطق اليمن خلال 2-5 أيام عمل. الدفع عند الاستلام متاح</p>
+    </div>
+    <div class="guarantee-card reveal" style="transition-delay:0.3s">
+      <span class="guarantee-icon">📦</span>
+      <h3>تغليف محكم</h3>
+      <p>يصلك المنتج في تغليف آمن ومحكم يحافظ على جودة الزيت حتى يصل إلى يديك</p>
+    </div>
+    <div class="guarantee-card reveal" style="transition-delay:0.4s">
+      <span class="guarantee-icon">💬</span>
+      <h3>دعم على مدار الساعة</h3>
+      <p>فريقنا متاح عبر واتساب للإجابة على جميع استفساراتك في أي وقت</p>
     </div>
   </div>
 </section>
@@ -1486,6 +1867,39 @@
       if (!isOpen) item.classList.add('open');
     });
   });
+
+  // ===== Countdown Timer =====
+  (function() {
+    // Set countdown to 24 hours from now (stored in sessionStorage to persist on refresh)
+    let endTime = sessionStorage.getItem('cdEnd');
+    if (!endTime) {
+      endTime = Date.now() + 24 * 60 * 60 * 1000;
+      sessionStorage.setItem('cdEnd', endTime);
+    }
+    endTime = parseInt(endTime);
+
+    function updateCountdown() {
+      const now = Date.now();
+      const diff = Math.max(0, endTime - now);
+      const hours = Math.floor(diff / 3600000);
+      const mins = Math.floor((diff % 3600000) / 60000);
+      const secs = Math.floor((diff % 60000) / 1000);
+      const pad = n => String(n).padStart(2, '0');
+      const hEl = document.getElementById('cd-hours');
+      const mEl = document.getElementById('cd-mins');
+      const sEl = document.getElementById('cd-secs');
+      if (hEl) hEl.textContent = pad(hours);
+      if (mEl) mEl.textContent = pad(mins);
+      if (sEl) sEl.textContent = pad(secs);
+      if (diff === 0) {
+        // Reset for next 24h
+        const newEnd = Date.now() + 24 * 60 * 60 * 1000;
+        sessionStorage.setItem('cdEnd', newEnd);
+      }
+    }
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+  })();
 
   // ===== Smooth scroll for nav links =====
   document.querySelectorAll('a[href^="#"]').forEach(a => {
